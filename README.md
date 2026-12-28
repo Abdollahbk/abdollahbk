@@ -46,13 +46,13 @@ I believe in learning by building, solving problems and continuously improving.
 **Backend & Programming**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,nodejs,express,java,spring" />
+  <img src="https://skillicons.dev/icons?i=python,nodejs,express" />
 </p>
 
 **Databases & Development Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,git,github,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,git,github,vscode" />
 </p>
 
 ---
