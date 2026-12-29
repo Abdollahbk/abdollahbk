@@ -57,11 +57,11 @@ I enjoy exploring how applications work, from frontend interfaces to backend sys
 
 ### BACKEND & PROGRAMMING
 
-<img src="https://skillicons.dev/icons?i=python,nodejs,express,java,spring,kotlin&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,nodejs,express&theme=dark" />
 
 ### DATABASES & TOOLS
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,git,github,vscode,postman&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,git,github,vscode&theme=dark" />
 
 </div>
 
